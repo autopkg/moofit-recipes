@@ -6,7 +6,7 @@
     <string>com.github.amsysuk-recipes.pkg.VisualStudioCode</string>
     <key>Description</key>
     <string>Downloads latest Visual Studio Code zip using the parent recipe
-    com.github.valdore86.download.visualstudiocode and builds a package.
+    com.github.jc0b.download.VisualStudioCode and builds a package.
     </string>
     <key>Input</key>
     <dict>
